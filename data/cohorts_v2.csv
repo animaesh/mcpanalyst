@@ -1,0 +1,4 @@
+cohort_id,cohort_name,description,created_date,cohort_type,segment_count,total_clients,total_accounts
+cohort_cmp_20251206_210731,BC Mortgage Credit Band Comparison,"Compare mortgage performance across superprime, prime, and subprime in BC",2025-12-06T21:07:31Z,comparison,3,12,12
+cohort_cmp_20251206_225436,ON Mortgage Credit Band Comparison,"Compare mortgage performance across superprime, prime, and subprime in ON",2025-12-06T22:54:36Z,comparison,3,0,3000
+cohort_cmp_20251206_225501,ON Mortgage Credit Band Comparison,"Compare mortgage performance across superprime, prime, and subprime in ON",2025-12-06T22:55:01Z,comparison,3,0,3000

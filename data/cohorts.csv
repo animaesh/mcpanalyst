@@ -1,0 +1,21 @@
+cohort_id,cohort_name,description,created_date,filter_criteria,client_count
+cohort_mass,Mass Segment,All clients in mass segment,2024-11-30T09:12:00Z,{},6000
+cohort_affluent,Affluent Segment,All clients in affluent segment,2024-11-30T09:12:00Z,{},3000
+cohort_premium,Premium Segment,All clients in premium segment,2024-11-30T09:12:00Z,{},1000
+cohort_ontario,Ontario Clients,All clients in Ontario,2024-11-30T09:12:00Z,{},4000
+cohort_prairies,Prairies Clients,All clients in Prairies region,2024-11-30T09:12:00Z,{},2000
+cohort_high_risk,High Risk Clients,Clients with bureau score below 650,2024-11-30T09:12:00Z,{},1500
+cohort_high_util,High Card Utilization,Card clients with utilization above 75 percent,2024-11-30T09:12:00Z,{},800
+cohort_delinquent,Delinquent Accounts,Accounts with 30 plus DPD,2024-11-30T09:12:00Z,{},400
+cohort_20251206_185034,Affluent Segment Clients,All clients in the Affluent segment,2025-12-06T18:50:34Z,"{""segment"": ""Affluent"", ""province_group"": null, ""province"": null, ""age_band"": null, ""primary_bank_only"": false, ""min_tenure_months"": null}",3000
+cohort_20251206_185037,Affluent Segment Clients,All clients in the Affluent segment,2025-12-06T18:50:37Z,"{""segment"": ""Affluent"", ""province_group"": null, ""province"": null, ""age_band"": null, ""primary_bank_only"": false, ""min_tenure_months"": null}",3000
+cohort_20251206_185323,Affluent Segment,All clients in the Affluent segment,2025-12-06T18:53:23Z,"{""segment"": ""Affluent"", ""province_group"": null, ""province"": null, ""age_band"": null, ""primary_bank_only"": false, ""min_tenure_months"": null}",3000
+cohort_20251206_185326,Affluent Segment Clients,All clients in the Affluent segment for analysis,2025-12-06T18:53:26Z,"{""segment"": ""Affluent"", ""province_group"": null, ""province"": null, ""age_band"": null, ""primary_bank_only"": false, ""min_tenure_months"": null}",3000
+cohort_20251206_185339,Affluent Segment Analysis,Affluent segment clients for provincial comparison,2025-12-06T18:53:39Z,"{""segment"": ""Affluent"", ""province_group"": null, ""province"": null, ""age_band"": null, ""primary_bank_only"": false, ""min_tenure_months"": null}",3000
+cohort_20251206_190304,Affluent Segment Clients,All clients in the Affluent segment for provincial comparison analysis,2025-12-06T19:03:04Z,"{""segment"": ""Affluent"", ""province_group"": null, ""province"": null, ""age_band"": null, ""primary_bank_only"": false, ""min_tenure_months"": null}",3000
+cohort_20251206_202658,Affluent Segment Clients,All clients in the Affluent segment for provincial comparison analysis,2025-12-06T20:26:58Z,"{""segment"": ""Affluent"", ""province_group"": null, ""province"": null, ""age_band"": null, ""primary_bank_only"": false, ""min_tenure_months"": null}",3000
+cohort_20251206_203613,Affluent Segment Clients,All clients in the Affluent segment for credit card origination analysis,2025-12-06T20:36:13Z,"{""segment"": ""Affluent"", ""province_group"": null, ""province"": null, ""age_band"": null, ""primary_bank_only"": false, ""min_tenure_months"": null}",3000
+cohort_20251206_204337,Affluent Segment Clients,All clients in the Affluent segment for provincial comparison analysis,2025-12-06T20:43:37Z,"{""segment"": ""Affluent"", ""province_group"": null, ""province"": null, ""age_band"": null, ""primary_bank_only"": false, ""min_tenure_months"": null}",3000
+cohort_20251206_205248,Affluent Segment Clients,All clients in the Affluent segment,2025-12-06T20:52:48Z,"{""segment"": ""Affluent"", ""province_group"": null, ""province"": null, ""age_band"": null, ""primary_bank_only"": false, ""min_tenure_months"": null}",3000
+cohort_20251206_205538,All Clients Card Analysis,All clients for card type profiling analysis,2025-12-06T20:55:38Z,"{""segment"": null, ""province_group"": null, ""province"": null, ""age_band"": null, ""primary_bank_only"": false, ""min_tenure_months"": null}",10000
+cohort_20251206_210250,Mass Ontario Clients,All Mass segment clients in Ontario,2025-12-06T21:02:50Z,"{""segment"": ""Mass"", ""province_group"": null, ""province"": ""ON"", ""age_band"": null, ""primary_bank_only"": false, ""min_tenure_months"": null}",4000

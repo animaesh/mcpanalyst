@@ -1,0 +1,64 @@
+{
+  "mcpServers": {
+    "client-cohort": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "D:\\October 2025\\mcp",
+        "run",
+        "python",
+        "Code Examples/mcp-analyst/servers/client_cohort_server.py"
+      ]
+    },
+    "client-risk": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "D:\\October 2025\\mcp",
+        "run",
+        "python",
+        "Code Examples/mcp-analyst/servers/client_risk_server.py"
+      ]
+    },
+    "card-origination": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "D:\\October 2025\\mcp",
+        "run",
+        "python",
+        "Code Examples/mcp-analyst/servers/card_origination_server.py"
+      ]
+    },
+    "card-performance": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "D:\\October 2025\\mcp",
+        "run",
+        "python",
+        "Code Examples/mcp-analyst/servers/card_performance_server.py"
+      ]
+    },
+    "mortgage-origination": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "D:\\October 2025\\mcp",
+        "run",
+        "python",
+        "Code Examples/mcp-analyst/servers/mortgage_origination_server.py"
+      ]
+    },
+    "mortgage-performance": {
+      "command": "uv",
+      "args": [
+        "--directory",
+        "D:\\October 2025\\mcp",
+        "run",
+        "python",
+        "Code Examples/mcp-analyst/servers/mortgage_performance_server.py"
+      ]
+    }
+  }
+}
